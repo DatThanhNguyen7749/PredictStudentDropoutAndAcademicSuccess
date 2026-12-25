@@ -1,0 +1,70 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "scoring": "f1_macro",
+  "classes": [
+    "Dropout",
+    "Enrolled",
+    "Graduate"
+  ],
+  "features": [
+    "Marital status",
+    "Application mode",
+    "Application order",
+    "Course",
+    "Daytime/evening attendance",
+    "Previous qualification",
+    "Previous qualification (grade)",
+    "Nacionality",
+    "Mother's qualification",
+    "Father's qualification",
+    "Mother's occupation",
+    "Father's occupation",
+    "Admission grade",
+    "Displaced",
+    "Educational special needs",
+    "Debtor",
+    "Tuition fees up to date",
+    "Gender",
+    "Scholarship holder",
+    "Age at enrollment",
+    "International",
+    "Curricular units 1st sem (credited)",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (evaluations)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "Curricular units 1st sem (without evaluations)",
+    "Curricular units 2nd sem (credited)",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (evaluations)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "Curricular units 2nd sem (without evaluations)",
+    "Unemployment rate",
+    "Inflation rate",
+    "GDP"
+  ],
+  "best_params": {
+    "MLP": {
+      "mlp__activation": "relu",
+      "mlp__alpha": 0.0001,
+      "mlp__hidden_layer_sizes": [
+        50
+      ],
+      "mlp__learning_rate_init": 0.001,
+      "mlp__solver": "adam"
+    },
+    "Decision Tree": {
+      "criterion": "gini",
+      "max_depth": 10,
+      "min_samples_leaf": 4,
+      "min_samples_split": 10
+    }
+  },
+  "cv_macro_f1": {
+    "MLP": 0.6723792406757387,
+    "Decision Tree": 0.6578946341718945
+  }
+}
