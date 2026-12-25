@@ -2,7 +2,7 @@
 
 Ứng dụng học máy trực quan nhằm **phân loại trạng thái học tập của sinh viên** thành ba nhóm `Dropout`, `Enrolled` và `Graduate`, sử dụng hai thuật toán **Multilayer Perceptron (MLP)** và **Decision Tree**.
 
-Dự án được thực hiện trong khuôn khổ bài tập lớn học phần **Machine Learning**. Ngoài source thực nghiệm Python, dự án có giao diện Streamlit để khám phá dữ liệu, huấn luyện mô hình, đánh giá kết quả và thử dự đoán trên dữ liệu đầu vào.
+Dự án được thực hiện trong khuôn khổ bài tập lớn học phần **Machine Learning**. Dự án bao gồm giao diện Streamlit để khám phá dữ liệu, huấn luyện mô hình, đánh giá kết quả và thử dự đoán trên dữ liệu đầu vào.
 
 > **Lưu ý về mục đích sử dụng:** Đây là sản phẩm học thuật để học tập và minh họa quy trình học máy. Kết quả dự đoán không phải kết luận chắc chắn về tương lai của một cá nhân và không được sử dụng làm căn cứ duy nhất để đưa ra quyết định bất lợi đối với sinh viên.
 
@@ -212,23 +212,6 @@ streamlit run app.py
 ```
 
 Streamlit sẽ hiển thị địa chỉ ứng dụng trong cửa sổ terminal và thường tự mở trình duyệt.
-
-### Nếu CMD báo không tìm thấy `requirements.txt`
-
-Hãy kiểm tra thư mục hiện tại:
-
-```cmd
-cd
- dir
-```
-
-Bạn phải đang ở thư mục dự án đã giải nén, không phải `C:\`, cũng không phải đang đứng bên trong file ZIP. Ví dụ:
-
-```cmd
-cd /d "C:\Users\ADMIN\Desktop\MachineLearning\PredictStudentDropout\student_dropout_system"
-```
-
-Sau đó chạy lại lệnh cài đặt thư viện.
 
 ## 9. Huấn luyện và sử dụng mô hình
 
