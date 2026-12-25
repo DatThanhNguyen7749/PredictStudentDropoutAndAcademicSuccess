@@ -250,8 +250,7 @@ Các hướng phát triển có thể gồm: xác định rõ mốc thời gian 
 ## 12. Tài liệu tham khảo
 
 1. Realinho, V., Vieira Martins, M., Machado, J., & Baptista, L. (2021). *Predict Students' Dropout and Academic Success* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5MC89. Dataset page: https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success
-2. Martins, M. V., Tolledo, D., Machado, J., Baptista, L. M. T., & Realinho, V. (2021). *Early prediction of student's performance in higher education: a case study*. Trends and Applications in Information Systems and Technologies. https://doi.org/10.1007/978-3-030-72657-7_16
-3. Villar, A., & de Andrade, C. R. V. (2024). *Supervised machine learning algorithms for predicting student dropout and academic success: a comparative study*. Discover Artificial Intelligence, 4, 2. https://doi.org/10.1007/s44163-023-00079-z
+2. Villar, A., & de Andrade, C. R. V. (2024). *Supervised machine learning algorithms for predicting student dropout and academic success: a comparative study*. Discover Artificial Intelligence, 4, 2. https://doi.org/10.1007/s44163-023-00079-z
 
 Bài báo của Villar và de Andrade được sử dụng làm tài liệu tham khảo cho bối cảnh nghiên cứu; thực nghiệm trong repository này vẫn giới hạn ở MLP và Decision Tree, sử dụng phương án baseline không SMOTE như mô tả ở trên.
 
